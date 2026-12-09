@@ -101,7 +101,7 @@ export default function Home() {
         <div>
           <p>
             Rossenaar Marketing is het bedrijf van Danny Rossenaar. Sinds juni
-            2024 help ik ondernemers met hun verhaal, content en online
+            2025 help ik ondernemers met hun verhaal, content en online
             campagnes. Vanuit Enkhuizen werk ik vooral in West-Friesland. Ook
             als je elders in Nederland onderneemt, kunnen we samenwerken.
           </p>

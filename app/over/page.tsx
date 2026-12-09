@@ -117,18 +117,18 @@ export default function Over() {
           <figcaption>Op locatie bij een klant.</figcaption>
         </figure>
         <div>
-          <Eyebrow>Rossenaar Marketing · sinds juni 2024</Eyebrow>
+          <Eyebrow>Rossenaar Marketing · sinds juni 2025</Eyebrow>
           <h2>
             Mensen kopen
             <br />
             <em>van mensen.</em>
           </h2>
           <p>
-            In juni 2024 begon ik Rossenaar Marketing. Wat ik vaak zie: social
+            In juni 2025 begon ik Rossenaar Marketing. Wat me opvalt: social
             media is voor veel ondernemers een ondergeschoven kindje, gevuld met
-            snelle AI-plaatjes. Maar mensen kopen van mensen. Je Instagram is je
-            visitekaartje, en bijna iedereen zit erop. Laat dus zien wie je
-            bent. Daar help ik je bij.
+            snelle AI-plaatjes. Zonde, want mensen kopen van mensen. Je Instagram
+            is je visitekaartje, en bijna iedereen zit erop. Laat dus zien wie
+            je bent. Daar help ik je bij.
           </p>
           <Button href="/contact" variant="outline">
             Vertel me over jouw bedrijf

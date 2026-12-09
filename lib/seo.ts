@@ -86,7 +86,7 @@ export const organizationGraph: SchemaNode[] = [
     worksFor: { '@id': organizationId },
     sameAs: [contact.linkedin],
     description:
-      'Danny Rossenaar is social media marketeer uit Enkhuizen en begon in juni 2024 Rossenaar Marketing. Daarvoor werkte hij acht jaar in de zorg.',
+      'Danny Rossenaar is social media marketeer uit Enkhuizen en begon in juni 2025 Rossenaar Marketing. Daarvoor werkte hij acht jaar in de zorg.',
   },
   {
     '@type': 'WebSite',
