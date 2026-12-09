@@ -9,7 +9,7 @@
 - `app/robots.ts`: publieke productie toegankelijk; previews uitgesloten.
 - `scripts/check_seo.py`: controle van de werkelijk gerenderde productiepagina’s, niet alleen de broncode.
 
-De bron voor Danny’s verhaal, start in juni 2024, regio en klantcases is de aangeleverde gebruikersinformatie. Telefoon, e-mail en LinkedIn komen uit het bestaande project. Voeg adres, openingstijden, prijzen, videopublicatiedatums en resultaatcijfers alleen toe na bevestiging.
+De bron voor Danny’s verhaal, start in juni 2025, regio en klantcases is de aangeleverde gebruikersinformatie. Telefoon, e-mail en LinkedIn komen uit het bestaande project. Voeg adres, openingstijden, prijzen, videopublicatiedatums en resultaatcijfers alleen toe na bevestiging.
 
 ## Google Search Console
 
